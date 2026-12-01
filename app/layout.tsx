@@ -1,6 +1,10 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
+import { Mansalva, Cormorant_Upright } from 'next/font/google'
+
+const script = Mansalva({ weight: '400', subsets: ['latin'], variable: '--font-script', display: 'swap' })
+const serifUpright = Cormorant_Upright({ weight: ['400', '500', '600'], subsets: ['latin'], variable: '--font-serif-upright', display: 'swap' })
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://shubhradia.vercel.app'
 
@@ -144,7 +148,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-IN" className="bg-background">
+    <html lang="en-IN" className={`bg-background ${script.variable} ${serifUpright.variable}`}>
       <body className="antialiased">
         <script
           type="application/ld+json"

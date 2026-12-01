@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import { AvatarHero } from '@/components/avatar-hero'
 
 const navItems = [
   { label: 'Story', href: '#story' },
@@ -510,29 +511,7 @@ export default function Home() {
         aria-hidden="true"
       />
 
-      <section className="hero section-pad" id="top">
-        <div className="hero-copy">
-          <h1>
-            <span className="hero-kicker">Shubh Radia — Product Manager &amp; Builder</span>
-            Connecting the dots
-            <br />
-            <em>between complexity and clarity.</em>
-          </h1>
-          <p className="hero-lede">
-            I&apos;m Shubh Radia. I work on products where systems are messy, decisions matter, and the job is to make
-            something genuinely useful for the people operating it.
-          </p>
-          <div className="hero-actions">
-            <a className="primary-link" href="#work">
-              See selected work
-            </a>
-            <a className="secondary-link" href="https://drive.google.com/file/d/1OaGpVz7F6UDeIeHsFCyLnjjdgJm6yu_c/view?usp=sharing" target="_blank" rel="noreferrer">
-              View resume
-            </a>
-          </div>
-        </div>
-        <StoryConstellation />
-      </section>
+      <AvatarHero />
 
       <section className="proof section-pad" aria-label="Key proof points">
         {proofPoints.map((point) => (
